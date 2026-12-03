@@ -11,7 +11,7 @@ Optional env vars:
 - `PORT`, `CLAUDE_MODEL`
 
 ## API
-`GET /api/quiz?count=10&category=mixed|quran|general`  (count 1–20)
+`GET /api/quiz?count=10&category=mixed|quran|general&difficulty=any|easy|medium|hard`  (count 1–20)
 
     {
       "generatedAt": "...",
@@ -35,3 +35,8 @@ Review AI-generated religious content before relying on it for teaching.
 
 ## Deploy
 Any Node host works (Render, Railway, Fly.io, VPS). Start command: `npm start`.
+
+## Public website (for everyone, no key needed)
+The site at `/` is open to the public and works on its own, with category, level and question-count pickers.
+Shareable quiz links: `/?start=1&category=quran&difficulty=hard&count=10`
+Developer docs page: `/docs`
